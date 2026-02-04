@@ -1,0 +1,256 @@
+================================================================================
+                    SAMPLE OUTPUT REPORT FORMAT
+                    (What your report will look like)
+================================================================================
+
+============================================================================
+              TEAM REGIX - FREEFIRE PC ANTI-CHEAT DETECTION REPORT
+============================================================================
+
+Report Generated: 2026-02-05 14:30
+Scanner Version: 1.0
+Developed By: TEAM REGIX - Security Division
+
+============================================================================
+                        COMPREHENSIVE SYSTEM INFORMATION
+============================================================================
+
+[PC BRANDING & IDENTIFICATION]
+Hostname: JAHID-PC
+Current User: JAHID
+System Manufacturer: ASUS
+System Model: VivoBook Pro 16 OLED
+
+[OPERATING SYSTEM]
+OS Name: Microsoft Windows 11 Pro
+OS Version: 10.0.22621
+OS Build: 22621
+
+[PROCESSOR INFORMATION]
+CPU Name: Intel(R) Core(TM) i7-12700H CPU @ 2.30GHz
+CPU Cores: 6
+CPU Logical Processors: 14
+CPU Max Clock Speed: 2400 MHz
+
+[MEMORY CONFIGURATION]
+Total RAM: 16 GB (16777216 KB)
+Available RAM: 8 GB (8388608 KB)
+
+[STORAGE CONFIGURATION]
+C:\ Drive Total Size: 512 GB
+C:\ Drive Free Space: 256 GB
+
+[BIOS INFORMATION]
+BIOS Manufacturer: American Megatrends Inc.
+BIOS Version: 310
+
+[NETWORK ADAPTERS]
+ Intel(R) Wireless-AC 9560
+ Realtek PCIe GbE Family Controller
+
+============================================================================
+[STEP 1/9] SUSPICIOUS PROCESS SCAN (Cheat-Related Keywords)
+============================================================================
+
+DESCRIPTION: This step scans all currently running processes against
+a database of known cheat engine keywords and suspicious tools.
+
+KEYWORDS BEING CHECKED:
+- Cheat Engines: cheatengine, artmoney, speedhack, holyengine
+- Emulators: memu, nox, bluestacks, ldplayer, amiduos, vmos
+- Injection Tools: injector, hacker, trainer, modloader
+- Network Tools: botnet, remoteshell, proxy
+
+[OK] No obvious cheat-related processes found.
+
+============================================================================
+[STEP 2/9] EMULATOR DETECTION
+============================================================================
+
+DESCRIPTION: Checks for Android emulators running on this system.
+FreeFirePC is designed for mobile devices, so emulator detection is
+important to verify if the game is being played on legitimate hardware.
+
+EMULATORS BEING CHECKED:
+- MEmu Player
+- LD Player
+- Nox Player
+- BlueStacks
+- VMOS
+
+[INFO] No known emulators currently running
+
+============================================================================
+[STEP 3/9] DRIVER ANALYSIS (Unsigned/Suspicious Drivers)
+============================================================================
+
+DESCRIPTION: Analyzes system drivers for unsigned or suspicious drivers
+that could indicate driver-level cheating or system modifications.
+Unsigned drivers are flagged as they pose potential security risks.
+
+SCAN DETAILS:
+- Queries all system drivers
+- Checks for unsigned driver flags
+- Reports driver manufacturer and status
+
+[INFO] Driver scan completed. See report for unsigned drivers.
+
+============================================================================
+[STEP 4/9] DLL INJECTION SCAN
+============================================================================
+
+DESCRIPTION: Scans for DLL files in sensitive locations that indicate
+potential DLL injection attacks. Injected DLLs are commonly used for
+runtime memory patching and cheat functionality.
+
+LOCATIONS SCANNED:
+- Windows TEMP folder (C:\Users\JAHID\AppData\Local\Temp\)
+- User AppData folder (C:\Users\JAHID\AppData\Roaming\)
+
+[OK] No obvious DLL injection patterns detected.
+
+============================================================================
+[STEP 5/9] HARDWARE ANOMALY DETECTION
+============================================================================
+
+DESCRIPTION: Analyzes hardware configuration to detect virtual or
+emulated graphics devices that would indicate a VM or non-standard setup.
+
+HARDWARE CHECKS:
+- GPU Count and Type
+- Virtualized GPU Detection
+- QXL Video Device (Common in VMs)
+
+GPU Count: 2
+[OK] No virtualized GPU detected
+[OK] No virtualized GPU detected
+
+============================================================================
+[STEP 6/9] VIRTUALIZATION LAYER DETECTION
+============================================================================
+
+DESCRIPTION: Detects if system is running on virtualized infrastructure
+such as VMware, VirtualBox, Hyper-V, or QEMU. Virtualization can be
+used to isolate cheat tools and evade some security measures.
+
+VIRTUALIZATION SYSTEMS CHECKED:
+- Microsoft Hyper-V
+- VMware
+- Oracle VirtualBox
+- QEMU/KVM
+
+[OK] No virtualization layers detected
+
+============================================================================
+[STEP 7/9] DEBUGGER & HOOKING TOOL DETECTION
+============================================================================
+
+DESCRIPTION: Detects debuggers and reverse-engineering tools commonly
+used to analyze, modify, or hook into game code and memory at runtime.
+These tools are frequently used for advanced cheating techniques.
+
+TOOLS BEING CHECKED:
+- x64dbg (64-bit debugger)
+- OllyDBG (32-bit debugger)
+- WinDBG (Windows debugger)
+- Cheat Engine
+- Art Money
+- IDA (Disassembler/Decompiler)
+
+[OK] No known debuggers detected
+
+============================================================================
+[STEP 8/9] NETWORK & VPN INDICATOR SCAN
+============================================================================
+
+DESCRIPTION: Checks for VPN adapters and proxy configurations that
+could indicate attempts to bypass geo-restrictions or hide malicious
+network activity related to cheat tool updates or C&C communications.
+
+NETWORK CHECKS:
+- TAP-Windows (OpenVPN)
+- Tunnel Adapters (Generic VPN)
+- Proxy Server Configuration
+
+[OK] No VPN/Proxy indicators found
+
+============================================================================
+[STEP 9/9] SUSPICIOUS BACKGROUND SERVICES
+============================================================================
+
+DESCRIPTION: Scans system background services for suspicious naming
+conventions or hidden services related to cheating tools. Services
+running in the background can persist and stay hidden from normal processes.
+
+SCAN METHOD:
+- Queries active services list
+- Searches for cheat/hack related keywords
+- Reports any matching services
+
+[INFO] Service scan completed
+
+============================================================================
+                    FINAL RISK ASSESSMENT SUMMARY
+============================================================================
+
+SCAN COMPLETION TIME: 2026-02-05 14:35
+
+RISK FINDINGS BREAKDOWN:
+============================================================================
+
+HIGH RISK FINDINGS:     0
+MEDIUM RISK FINDINGS:   0
+LOW RISK FINDINGS:      0
+
+OVERALL RISK LEVEL: LOW
+
+============================================================================
+                    STEP-BY-STEP SCAN SUMMARY
+============================================================================
+
+[STEP 1] Process Scanning .......................... COMPLETED
+[STEP 2] Emulator Detection ........................ COMPLETED
+[STEP 3] Driver Analysis ........................... COMPLETED
+[STEP 4] DLL Injection Detection ................... COMPLETED
+[STEP 5] Hardware Anomaly Detection ................ COMPLETED
+[STEP 6] Virtualization Detection .................. COMPLETED
+[STEP 7] Debugger Detection ........................ COMPLETED
+[STEP 8] Network/VPN Detection ..................... COMPLETED
+[STEP 9] Suspicious Services Detection ............ COMPLETED
+
+============================================================================
+                              RECOMMENDATIONS
+============================================================================
+
+[OK] System appears clean from obvious cheat indicators
+[INFO] No high-risk tools or suspicious processes detected
+[REMINDER] This scan detects common cheat patterns only
+[REMINDER] More sophisticated cheats may not be detected
+
+============================================================================
+                            SCAN COMPLETION INFO
+============================================================================
+
+Scan completed at: 2026-02-05 14:35
+Scanner Version: 1.0
+Developed By: TEAM REGIX - Security Division
+
+NOTE:
+- This tool performs READ-ONLY detection only
+- No system files or drivers were modified
+- Results are for informational purposes
+- False positives are possible - verify findings before action
+
+DISCLAIMER:
+This scan uses pattern matching and statistical analysis to identify
+potential cheat indicators. Results are not 100% accurate. Some
+legitimate software may trigger alerts. Always verify findings before
+taking corrective action.
+
+Powered by TEAM REGIX Security Scanner
+For issues or false positives, contact game support.
+
+============================================================================
+
+END OF SAMPLE REPORT
+This is what your actual report will look like when you run the scanner.

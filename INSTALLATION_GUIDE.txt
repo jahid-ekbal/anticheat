@@ -1,0 +1,343 @@
+================================================================================
+                    INSTALLATION & SETUP GUIDE
+                    FreeFirePC Anti-Cheat Scanner v1.0
+================================================================================
+
+📥 DOWNLOAD & INSTALLATION
+================================================================================
+
+STEP 1: DOWNLOAD FROM GITHUB
+────────────────────────────
+
+Option A: Using the README.md Download Button
+1. Open: README.md (in your anticheat folder)
+2. Look for: "📥 DOWNLOAD FreeFirePC_AntiCheat_Scanner.bat"
+3. Click the blue download button
+4. File will be saved to your Downloads folder
+
+Option B: Direct GitHub Link
+1. Visit: https://github.com/TEAMREGIX/FreeFirePC-AntiCheat-Scanner
+2. Go to Releases section
+3. Download: FreeFirePC_AntiCheat_Scanner.bat (v1.0)
+4. File will be saved to your Downloads folder
+
+Option C: Manual URL Download
+Link: https://github.com/TEAMREGIX/FreeFirePC-AntiCheat-Scanner/releases/download/v1.0/FreeFirePC_AntiCheat_Scanner.bat
+
+STEP 2: LOCATE THE DOWNLOADED FILE
+──────────────────────────────────
+
+After downloading:
+1. Open: Downloads folder on your computer
+2. Find: FreeFirePC_AntiCheat_Scanner.bat
+3. You should see a file icon with a .bat extension
+
+STEP 3: RUN THE SCANNER
+──────────────────────
+
+Method A (Quick Run):
+1. Double-click: FreeFirePC_AntiCheat_Scanner.bat
+2. Scanner will start immediately
+
+Method B (Run as Administrator - Recommended):
+1. Right-click: FreeFirePC_AntiCheat_Scanner.bat
+2. Select: "Run as administrator"
+3. Click: Yes when prompted
+
+STEP 4: AUTHENTICATION
+──────────────────────
+
+When the scanner launches:
+1. You will see a login prompt
+2. Enter Username: regix
+3. Enter Password: jahid
+4. Press: Enter
+5. You will see: "[OK] AUTHENTICATION SUCCESSFUL"
+
+Note: You have 3 attempts before the tool closes
+
+STEP 5: WAIT FOR SCANNING
+─────────────────────────
+
+The scanner will:
+1. Gather your system information (1 minute)
+2. Run 9 scanning steps (4-7 minutes)
+3. Generate your report (1 minute)
+4. Total time: 5-10 minutes
+
+You will see:
+- [^^!] Step indicators
+- Progress updates
+- Scanning status
+- Final results
+
+STEP 6: CHECK YOUR DESKTOP
+──────────────────────────
+
+When scanning completes:
+1. Minimize or close the scanner window
+2. Look at your Desktop
+3. You will see a new file: AntiCheat_Report_2026-02-05.txt
+   (Date will be today's date)
+4. Double-click to open and read the report
+
+STEP 7: REVIEW YOUR REPORT
+──────────────────────────
+
+Your report contains:
+✓ Your PC configuration
+✓ All 9 scanning step results
+✓ Risk assessment (LOW/MEDIUM/HIGH)
+✓ Recommendations
+✓ Complete audit trail
+
+===============================================================================
+
+📍 WHERE FILES ARE SAVED
+===============================================================================
+
+REPORT FILE LOCATION:
+
+Before (Original):
+Location: Same folder as the .bat file
+Example: c:\Users\JAHID\OneDrive\Desktop\anticheat\AntiCheat_Report_2026-02-05.txt
+
+After (Enhanced):
+Location: Your Desktop
+Example: c:\Users\JAHID\Desktop\AntiCheat_Report_2026-02-05.txt
+
+✅ ADVANTAGE:
+Reports are always on your Desktop for easy access!
+
+✅ AUTOMATIC LOCATION:
+No need to remember where files are saved - check your Desktop!
+
+✅ DATE-ORGANIZED:
+Each report has today's date in the filename
+Multiple scans won't overwrite - each creates a new file
+
+===============================================================================
+
+🎯 DESKTOP PATH EXPLAINED
+===============================================================================
+
+Your Desktop path is automatically detected as:
+%userprofile%\Desktop
+
+This expands to:
+C:\Users\[YourUsername]\Desktop
+
+For example:
+C:\Users\JAHID\Desktop
+
+Where to find reports:
+1. Click: Windows key
+2. Type: Desktop
+3. Open: Desktop folder
+4. Find: AntiCheat_Report_*.txt files
+
+Or directly:
+1. Double-click: This PC / My Computer
+2. Navigate: Users → YourUsername → Desktop
+3. Look for: AntiCheat_Report files
+
+===============================================================================
+
+📊 REPORT FILENAME FORMAT
+===============================================================================
+
+Report names follow this pattern:
+AntiCheat_Report_YYYY-MM-DD.txt
+
+Examples:
+- AntiCheat_Report_2026-02-05.txt (February 5, 2026)
+- AntiCheat_Report_2026-02-10.txt (February 10, 2026)
+- AntiCheat_Report_2026-03-15.txt (March 15, 2026)
+
+✅ Benefits of date-based naming:
+- Easy to find today's report
+- Can track changes over time
+- Multiple reports don't overlap
+- Automatic organization
+
+===============================================================================
+
+⚙️ SETUP OPTIONS
+===============================================================================
+
+OPTION 1: QUICK START
+→ Download the .bat file
+→ Double-click to run
+→ Reports go to Desktop
+→ Done!
+
+OPTION 2: FOLDER ORGANIZATION
+→ Create a folder: C:\Anticheat Tools
+→ Keep the .bat file there
+→ Reports still go to Desktop
+→ Keep scanner organized
+
+OPTION 3: STARTUP SHORTCUT
+→ Right-click the .bat file
+→ Select: Send to → Desktop (create shortcut)
+→ Now you can launch from Desktop shortcut
+→ Reports also go to Desktop
+
+OPTION 4: RUN FROM ANY LOCATION
+→ Place the .bat anywhere
+→ Reports will always go to your Desktop
+→ Works from any folder
+
+===============================================================================
+
+🔧 TROUBLESHOOTING SETUP
+===============================================================================
+
+ISSUE: "Cannot find file"
+SOLUTION: 
+1. Download again from GitHub
+2. Save to a known location
+3. Run from that location
+
+ISSUE: "Access Denied" errors
+SOLUTION:
+1. Right-click the .bat file
+2. Select "Run as Administrator"
+3. Click "Yes" when prompted
+
+ISSUE: Authentication failed
+SOLUTION:
+1. Username must be: regix (lowercase)
+2. Password must be: jahid (lowercase)
+3. You have 3 attempts
+4. Run again if you exceed attempts
+
+ISSUE: Report not appearing on Desktop
+SOLUTION:
+1. Check if Desktop folder is hidden
+2. Press: Ctrl+H to show hidden files
+3. Minimize all windows to see Desktop
+4. Refresh Desktop: Press F5
+5. Check Desktop folder location
+6. Run scanner again as Administrator
+
+ISSUE: "Permission Denied" when saving report
+SOLUTION:
+1. Right-click .bat file
+2. Select: Run as Administrator
+3. This ensures write permissions to Desktop
+
+ISSUE: Scanner won't start
+SOLUTION:
+1. Check if Windows has blocked the file
+2. Properties → General → Check "Unblock"
+3. Click Apply → OK
+4. Try running again
+
+===============================================================================
+
+✅ VERIFICATION CHECKLIST
+===============================================================================
+
+Before running the scanner:
+
+✓ I have downloaded the .bat file from GitHub
+✓ The file is named: FreeFirePC_AntiCheat_Scanner.bat
+✓ I can locate the file on my computer
+✓ I'm running Windows 7 or later
+✓ I have administrator privileges
+
+When running the scanner:
+
+✓ I enter Username: regix
+✓ I enter Password: jahid
+✓ I see: [OK] AUTHENTICATION SUCCESSFUL
+✓ Scanner starts the 9-step process
+✓ I wait 5-10 minutes for completion
+
+After scanning completes:
+
+✓ I check my Desktop
+✓ I find: AntiCheat_Report_[DATE].txt
+✓ I can open and read the report
+✓ Report shows my PC configuration
+✓ Report shows scanning results
+✓ Report shows risk assessment
+✓ Report shows recommendations
+
+===============================================================================
+
+📚 DOCUMENTATION TO READ
+===============================================================================
+
+After setup, read these guides:
+
+1. START_HERE_README.txt
+   Time: 2-3 minutes
+   Content: Visual summary and quick start
+
+2. QUICK_REFERENCE_GUIDE.txt
+   Time: 10-15 minutes
+   Content: Simple how-to and explanations
+
+3. SAMPLE_REPORT_OUTPUT.txt
+   Time: 5 minutes
+   Content: Example of what your report looks like
+
+===============================================================================
+
+🎯 NEXT STEPS AFTER INSTALLATION
+===============================================================================
+
+1. DOWNLOAD ✓ (You've done this)
+2. RUN THE SCANNER
+3. READ YOUR REPORT
+4. FOLLOW RECOMMENDATIONS
+5. SCAN MONTHLY FOR UPDATES
+
+===============================================================================
+
+⚡ QUICK REFERENCE
+===============================================================================
+
+Download button location:
+→ README.md file → "📥 DOWNLOAD" button
+
+GitHub repository:
+→ https://github.com/TEAMREGIX/FreeFirePC-AntiCheat-Scanner
+
+Direct download link:
+→ https://github.com/TEAMREGIX/FreeFirePC-AntiCheat-Scanner/releases/download/v1.0/FreeFirePC_AntiCheat_Scanner.bat
+
+Credentials:
+→ Username: regix
+→ Password: jahid
+
+Report location:
+→ Your Desktop (Automatic)
+
+Report name format:
+→ AntiCheat_Report_YYYY-MM-DD.txt
+
+Support:
+→ Check QUICK_REFERENCE_GUIDE.txt troubleshooting section
+→ Run as Administrator if issues occur
+
+===============================================================================
+
+🎉 YOU'RE READY!
+===============================================================================
+
+Your scanner is downloaded and ready to use!
+
+Next: Run FreeFirePC_AntiCheat_Scanner.bat
+
+Then: Check your Desktop for the report file
+
+Finally: Read and follow your personalized recommendations
+
+Questions? See QUICK_REFERENCE_GUIDE.txt (FAQ section)
+
+Good luck! 🛡️
+
+===============================================================================

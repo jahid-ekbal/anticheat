@@ -1,0 +1,342 @@
+================================================================================
+                        QUICK REFERENCE GUIDE
+                    FreeFirePC Anti-Cheat Scanner v1.0
+================================================================================
+
+WHAT HAS BEEN ENHANCED
+================================================================================
+
+✓ Output Function Created
+  - Unified console and file output
+  - Color-coded severity levels
+  - Centralized message management
+
+✓ Comprehensive PC Configuration Detection
+  - PC Branding (Hostname, Manufacturer, Model)
+  - OS Information (Name, Version, Build)
+  - CPU Details (Model, Cores, Threads, Speed)
+  - Memory Status (Total, Available in GB)
+  - Storage Info (Total, Free Space)
+  - BIOS Information
+  - Network Adapters
+
+✓ 9-Step Scanning Process
+  - Each step has detailed description
+  - Specific keywords/items being checked
+  - Clear pass/fail results
+  - Risk assessment per step
+
+✓ Comprehensive Report Generation
+  - Detailed PC configuration
+  - Step-by-step findings
+  - Risk assessment summary
+  - Actionable recommendations
+  - Complete audit trail
+
+================================================================================
+
+HOW TO USE
+================================================================================
+
+1. RUN THE SCANNER:
+   Double-click: FreeFirePC_AntiCheat_Scanner.bat
+   
+2. ENTER CREDENTIALS:
+   Username: regix
+   Password: jahid
+   
+3. WAIT FOR SCAN:
+   Watch the 9 steps execute
+   Read the console output
+   Note any alerts or warnings
+
+4. REVIEW CONSOLE OUTPUT:
+   At end of scan, you'll see:
+   - Overall Risk Level
+   - Number of findings by severity
+   - Report file location
+
+5. CHECK THE GENERATED REPORT:
+   File: AntiCheat_Report_[DATE].txt
+   Location: Same folder as the scanner
+   
+6. FOLLOW RECOMMENDATIONS:
+   Based on risk level (LOW/MEDIUM/HIGH)
+
+================================================================================
+
+THE 9 SCANNING STEPS EXPLAINED
+================================================================================
+
+STEP 1: SUSPICIOUS PROCESS SCAN
+       What: Checks running processes
+       Why:  Detect active cheat tools
+       Keywords: Cheat engines, injectors, emulators, network tools
+
+STEP 2: EMULATOR DETECTION
+       What: Checks for Android emulators
+       Why:  FreeFirePC is meant for mobile, emulators may hide cheats
+       Tools: MEmu, LD Player, Nox, BlueStacks, VMOS
+
+STEP 3: DRIVER ANALYSIS
+       What: Examines system drivers
+       Why:  Unsigned drivers can inject code at kernel level
+       Focus: Unsigned/suspicious drivers
+
+STEP 4: DLL INJECTION DETECTION
+       What: Searches for DLL files in temp locations
+       Why:  Injected DLLs modify game code at runtime
+       Locations: TEMP, AppData folders
+
+STEP 5: HARDWARE ANOMALY DETECTION
+       What: Checks GPU configuration
+       Why:  Virtualized/emulated GPUs indicate VM usage
+       Focus: GPU count, type, virtualization
+
+STEP 6: VIRTUALIZATION LAYER DETECTION
+       What: Looks for VM host software
+       Why:  VMs can isolate and hide cheat tools
+       Systems: Hyper-V, VMware, VirtualBox, QEMU
+
+STEP 7: DEBUGGER DETECTION
+       What: Scans for reverse-engineering tools
+       Why:  Debuggers analyze and modify game code
+       Tools: x64dbg, OllyDBG, WinDBG, Cheat Engine, Art Money, IDA
+
+STEP 8: NETWORK/VPN DETECTION
+       What: Checks for VPN and proxy settings
+       Why:  VPNs hide cheat tool communication
+       Focus: VPN adapters, proxy configuration
+
+STEP 9: SUSPICIOUS SERVICES DETECTION
+       What: Checks background services
+       Why:  Cheat services can run hidden in background
+       Method: Service name keyword matching
+
+================================================================================
+
+RISK LEVELS EXPLAINED
+================================================================================
+
+HIGH RISK = IMMEDIATE ATTENTION NEEDED
+           Your system has indicators suggesting cheating tools
+           Take action immediately (see recommendations)
+           Possible causes:
+           - Cheat Engine/Art Money installed
+           - Debuggers running
+           - Suspicious services
+           
+MEDIUM RISK = REVIEW AND TAKE PRECAUTIONS
+             Some suspicious indicators detected
+             Review findings carefully
+             May be false positives
+             Possible causes:
+             - Legitimate developer tools
+             - Emulators/virtualization
+             - Security software
+             
+LOW RISK = SYSTEM APPEARS CLEAN
+         No obvious cheat indicators
+         System is generally safe to play on
+         Continue normal use
+
+================================================================================
+
+INTERPRETING YOUR REPORT
+================================================================================
+
+LOOK FOR:
+
+[ALERT] Messages:
+→ Highest priority
+→ Usually indicate HIGH risk findings
+→ Require immediate investigation
+
+[WARNING] Messages:
+→ Medium priority
+→ Usually indicate MEDIUM risk findings
+→ Should be reviewed and understood
+
+[CAUTION] Messages:
+→ Medium priority
+→ May indicate legitimate tools
+→ Verify before taking action
+
+[OK] Messages:
+→ Lowest priority
+→ Safe/clean findings
+→ No action needed
+
+[INFO] Messages:
+→ Informational only
+→ May be informational (VPN)
+→ Review context for severity
+
+================================================================================
+
+PC CONFIGURATION INFO IN REPORT
+================================================================================
+
+Your report includes:
+
+HOSTNAME & USER:
+- Your computer's name and login
+
+SYSTEM MANUFACTURER & MODEL:
+- Who made your computer
+- The specific model
+
+OPERATING SYSTEM:
+- Windows version and build number
+
+PROCESSOR:
+- CPU model
+- Number of cores and threads
+- Clock speed
+
+MEMORY:
+- Total RAM installed
+- RAM currently available
+
+STORAGE:
+- C: drive total size
+- C: drive free space
+
+BIOS:
+- Firmware manufacturer
+- Firmware version
+
+NETWORK:
+- All network adapters installed
+
+This helps the scanner understand your PC configuration
+and identify anomalies.
+
+================================================================================
+
+WHAT TO DO BASED ON RISK LEVEL
+================================================================================
+
+IF HIGH RISK:
+1. Close the scanner
+2. Disconnect from internet
+3. Run full antivirus scan
+4. Check installed programs for unknown software
+5. Review startup processes
+6. If you don't recognize the alerts, uninstall suspicious programs
+7. If alerts are for known tools you use (developer tools), you may whitelist them
+8. Contact game support if unsure
+
+IF MEDIUM RISK:
+1. Review the specific findings
+2. Research any flagged tools
+3. Determine if they're legitimate
+4. If legitimate (development tools), keep them but understand they may affect gameplay
+5. If suspicious, uninstall
+6. Consider removing unnecessary tools before playing
+7. Run antivirus scan just to be safe
+
+IF LOW RISK:
+1. System appears clean
+2. You can play normally
+3. Keep system updated
+4. Regular antivirus scans recommended
+5. Avoid installing suspicious software
+
+================================================================================
+
+LEGITIMATE TOOLS THAT MAY TRIGGER ALERTS
+================================================================================
+
+These are LEGITIMATE tools that may trigger medium/low risk alerts:
+
+- Debuggers: Visual Studio, WinDBG, x64dbg (Developer tools)
+- Virtualization: VMware, VirtualBox, Hyper-V (Development VMs)
+- VPN: OpenVPN, ProtonVPN, NordVPN (Legitimate privacy tools)
+- Emulators: Android Studio emulator (Mobile development)
+- Disassemblers: IDA, Ghidra (Security research)
+
+If you use these for work, they may be flagged but are legitimate uses.
+Contact game support for verification if needed.
+
+================================================================================
+
+FILES GENERATED/CREATED
+================================================================================
+
+1. FreeFirePC_AntiCheat_Scanner.bat (ENHANCED)
+   - Main scanning script
+   - 986 lines of code
+   - Comprehensive checks
+
+2. AntiCheat_Report_[DATE].txt (GENERATED EACH RUN)
+   - Your detailed scan report
+   - PC configuration
+   - Step-by-step findings
+   - Risk assessment
+   - Recommendations
+
+3. UPDATES_SUMMARY.txt (REFERENCE)
+   - Summary of all enhancements
+   - Technical details
+   - Feature list
+
+4. SAMPLE_REPORT_OUTPUT.txt (REFERENCE)
+   - Example of what report looks like
+   - Helps understand format
+
+5. QUICK_REFERENCE_GUIDE.txt (THIS FILE)
+   - Quick explanation of everything
+   - How to use
+   - What to do with results
+
+================================================================================
+
+TROUBLESHOOTING
+================================================================================
+
+ISSUE: Password/Username error
+FIX: Username is "regix", Password is "jahid" (case sensitive)
+
+ISSUE: Permission denied errors
+FIX: Run as Administrator (right-click → Run as Administrator)
+
+ISSUE: No report file generated
+FIX: Check same folder as .bat file, may need admin rights
+
+ISSUE: Scan takes very long
+FIX: Normal - depends on system size and process count
+     Can take 5-10 minutes
+
+ISSUE: False positives
+FIX: Review specific finding in report
+     Research the flagged tool
+     Contact game support if unsure
+
+================================================================================
+
+SUMMARY OF FEATURES
+================================================================================
+
+✓ Comprehensive PC Configuration Detection
+✓ 9-Step Sequential Scanning Process
+✓ Real-Time Console Feedback
+✓ Detailed Text Report Generation
+✓ Risk Assessment by Severity
+✓ Specific Recommendations by Risk Level
+✓ Complete Audit Trail
+✓ Color-Coded Output
+✓ Read-Only Operation (Safe)
+✓ Authentication System
+✓ Timestamped Reports
+✓ Multiple Risk Indicators
+
+================================================================================
+
+Need Help?
+For issues, false positives, or questions:
+Contact: game support
+Developer: TEAM REGIX Security Division
+Version: 1.0
+
+================================================================================
